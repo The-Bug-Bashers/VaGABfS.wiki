@@ -1,19 +1,21 @@
 Welcome to the VaGABfS wiki!
 
-# manual
-## Commands
-### Commandstructure
-#### Executing a command
+# Commands
+## Commandstructure
+### Executing a command
 To execute a command, you have to mention the bot followed by the command you want to execute.
 
-#### Permissions to execute a command
-For some commands, it is necessary to be whitelisted to execute some crucial commands like `stopBot`.
+### Permissions to execute a command
+There are three levels of permissions: Users, Moderatores and Admins.
+* Every group member is a User per deafault, Users can execute simple comands like `whoAreYou`, `vote` or `voteInfo`.
+* Moderatores can execute moast commands (for example `voting`)
+* Admins can execute every comand (inclouding `stopBot`)
 
-### Testing/Debugging
-#### logNewMessages
+## manual
+### logNewMessages
 Logs the new messages from the last ~10 seconds to the selected signal chat.
 
-#### stopBot
+### stopBot
 Stops the bot (To reactivate it, you have to restart the file in the command line).
 
-### More commands will be added soon.
+## More commands will be added soon.
