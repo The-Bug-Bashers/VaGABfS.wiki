@@ -5,7 +5,7 @@ Welcome to the VaGABfS wiki!
 ### Executing a command
 To execute a command, you have to mention the bot followed by the command you want to execute.
 
-### Permissions to execute a command
+### Rights to execute a command
 There are three levels of permissions: Users, Moderatores and Admins.
 * Every group member is a User per deafault, Users can execute simple comands like `whoAreYou`, `vote` or `voteInfo`.
 * Moderatores can execute moast commands (for example `voting`)
