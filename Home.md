@@ -12,10 +12,21 @@ There are three levels of permissions: Users, Moderatores and Admins.
 * Admins can execute every comand (inclouding `stopBot`)
 
 ## manual
-### logNewMessages
+### user commands
+#### whoAreYou
+Sends this message: https://github.com/The-Bug-Bashers/VaGABfS/issues/2#issuecomment-1944608547
+
+#### vote
+Give your opinion to one of the currently running votings
+
+#### voteInfo
+Have a summary of all running votings and see the current state of the results
+
+### admin commands
+#### logNewMessages
 Logs the new messages from the last ~10 seconds to the selected signal chat.
 
-### stopBot
+#### stopBot
 Stops the bot (To reactivate it, you have to restart the file in the command line).
 
 ## More commands will be added soon.
