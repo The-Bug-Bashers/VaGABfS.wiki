@@ -2,7 +2,7 @@ Welcome to the VaGABfS wiki!
 
 # manual
 ## Commands
-###Commandstructure
+### Commandstructure
 #### Executing a command
 To execute a command, you have to mention the bot followed by the command you want to execute.
 
