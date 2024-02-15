@@ -13,8 +13,17 @@ There are three levels of permissions: Users, Moderatores and Admins.
 
 ## manual
 ### user commands
+
 #### whoAreYou
 Sends this message: https://github.com/The-Bug-Bashers/VaGABfS/issues/2#issuecomment-1944608547
+
+**-m / --mention** 
+
+`-m` or `--mention` is used to specify to wich user VaGABfS should reply.
+
+**-p / --private**
+
+`-p` or `--private` is used to send the whoAreYou message via a private chat.
 
 #### vote
 Give your opinion to one of the currently running votings
