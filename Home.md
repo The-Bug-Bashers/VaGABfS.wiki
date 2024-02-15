@@ -1,5 +1,12 @@
 Welcome to the VaGABfS wiki!
 
+# Setup-Guide
+To setup VaGABfS, follow the instructions below:
+1. Install and and activate signal-cli. For more information, see [Quickstart](https://github.com/AsamK/signal-cli/wiki/Quickstart).
+2. Download and run VaGABfS.sh from our repository.
+
+Please note that VaGABfS.sh must always be running in order for VaGABfS to be active.
+
 # Command structure
 ## Executing a command
 To execute a command, you have to mention the bot followed by the command you want to execute.
