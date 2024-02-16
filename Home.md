@@ -38,6 +38,8 @@ Shows the role of the specified user
 
 `-u` or `--user` is used to specify the user. If the command is executed without the attribute, the role of the author will be returnend.
 
+### help
+Displays a message to provide help with using VaGABfS.
 ### vote
 Give your opinion to one of the currently running votings.
 
