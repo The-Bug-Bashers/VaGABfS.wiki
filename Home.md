@@ -53,4 +53,13 @@ Logs the new messages from the last ~10 seconds to the selected signal chat.
 ### stopBot
 Stops the bot (To reactivate it, you have to restart the file in the command line).
 
+### logUpcomingActions
+Logs the UpcomingActions Arrays to to the signal chat.
+
+### deleteUpcomingAction
+Deletes one upcoming action. The command should be executed like this: `deleteUpcomingAction <number of upcomingAction that should be deleted>`
+
+### addUpcomingAction
+Adds an upcoming action. The command should be executed like this: `addUpcomingAction "<argument 1> < argument 2> <argument 3> <argument 4> <argument 5> <argument 6> <argument 7> <argument 8>"`
+
 ## More commands will be added soon.
