@@ -19,13 +19,14 @@ There are three levels of permissions: users, moderators and admins.
 
 # Manual
 ## User commands
+user commands are commands that everyone can execute.
 
 ### whoAreYou
 Sends this message: https://github.com/The-Bug-Bashers/VaGABfS/issues/2#issuecomment-1944608547
 
 **-m / --mention** 
 
-`-m` or `--mention` is used to specify to which user VaGABfS should reply.
+`-m` or `--mention` is used to specify to which user VaGABfS should reply. The `-m` or `--mention` attribute can ownly be used by Moderatores or Admins.
 
 **-p / --private**
 
@@ -48,6 +49,8 @@ Give your opinion to one of the currently running votings.
 Have a summary of all running votings and see the current state of the results.
 
 ## admin commands
+Admin commands are commands that ownly admins can execute.
+
 ### logNewMessages
 Logs the new messages from the last ~10 seconds to the selected signal chat.
 
