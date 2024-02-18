@@ -75,7 +75,7 @@ Changes the description of a group. (example: `changeGroupDescription <new group
 Logs the new messages from the last ~10 seconds to the selected signal chat.
 
 ### stopBot
-Stops the bot (To reactivate it, you have to restart the file in the command line).
+Stops the bot (To reactivate it, you have to restart the file in the command line). Once you execute `stopBot` you will get prompted to enshure you realy want to stop VaGABvS, you have to respond within two minutes with `stopBot yes` to stop VaGABfS.
 
 ### logUpcomingActions
 Logs the UpcomingActions arrays to the signal chat.
