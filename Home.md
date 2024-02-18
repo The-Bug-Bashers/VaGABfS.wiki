@@ -19,14 +19,14 @@ There are three levels of permissions: users, moderators and admins.
 
 # Manual
 ## User commands
-user commands are commands that everyone can execute.
+User commands are commands that everyone can execute.
 
 ### whoAreYou
 Sends this message: https://github.com/The-Bug-Bashers/VaGABfS/issues/2#issuecomment-1944608547
 
 **-m / --mention** 
 
-`-m` or `--mention` is used to specify to which user VaGABfS should reply. The `-m` or `--mention` attribute can ownly be used by Moderatores or Admins.
+`-m` or `--mention` is used to specify to which user VaGABfS should reply. The `-m` or `--mention` attribute can only be used by moderators or admins.
 
 **-p / --private**
 
@@ -49,25 +49,25 @@ Give your opinion to one of the currently running votings.
 Have a summary of all running votings and see the current state of the results.
 
 ## admin commands
-Admin commands are commands that ownly admins can execute.
+Admin commands are commands that only admins can execute.
 
 ### addMember
-Adds a user to a group. the Target user should be specifyed using the `-u` or `--user` attribute followed by the telephone number starting with the countrycode. (example `addMember -u +491234567890`) 
+Adds a user to a group. The target user should be specified using the `-u` or `--user` attribute followed by the telephone number starting with the country-code. (example: `addMember -u +491234567890`)
 
 ### removeMember
-Removes a user from a group. The target user should be specifyed using the `-u` or `--user` attribute followed by the telephone number starting with the countrycode. (example `removeMember -u +491234567890`) 
+Removes a user from a group. The target user should be specified using the `-u` or `--user` attribute followed by the telephone number starting with the country-code. (example: `removeMember -u +491234567890`)
 
 ### makeAdmin
-Grants a user from a group administrator rights. The target user should be specifyed using the `-u` or `--user` attribute followed by the telephone number starting with the countrycode. (example `makeAdmin -u +491234567890`) 
+Grants a user from a group administrator rights. The target user should be specified using the `-u` or `--user` attribute followed by the telephone number starting with the country-code. (example: `makeAdmin -u +491234567890`)
 
 ### revokeAdmin
-Revokes the administrator rights from a user of a group. The target user should be specifyed using the `-u` or `--user` attribute followed by the telephone number starting with the countrycode. (example `revokeAdmin -u +491234567890`) 
+Revokes the administrator rights from a user of a group. The target user should be specified using the `-u` or `--user` attribute followed by the telephone number starting with the country-code. (example: `revokeAdmin -u +491234567890`) 
 
 ### changeGroupName
-changes the name of a group. (example `changeGroupName "<new grooup name>"`)
+Changes the name of a group. (example: `changeGroupName <new group name>`)
 
 ### changeGroupDescription
-changes the descrition of a group. (example `changeGroupDescription "<new grooup description>"`)
+Changes the description of a group. (example: `changeGroupDescription <new group description>`)
 
 ### logNewMessages
 Logs the new messages from the last ~10 seconds to the selected signal chat.
