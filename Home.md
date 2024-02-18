@@ -51,6 +51,24 @@ Have a summary of all running votings and see the current state of the results.
 ## admin commands
 Admin commands are commands that ownly admins can execute.
 
+### addMember
+Adds a user to a group. the Target user should be specifyed using the `-u` or `--user` attribute followed by the telephone number starting with the countrycode. (example `addMember -u +491234567890`) 
+
+### removeMember
+Removes a user from a group. The target user should be specifyed using the `-u` or `--user` attribute followed by the telephone number starting with the countrycode. (example `removeMember -u +491234567890`) 
+
+### makeAdmin
+Grants a user from a group administrator rights. The target user should be specifyed using the `-u` or `--user` attribute followed by the telephone number starting with the countrycode. (example `makeAdmin -u +491234567890`) 
+
+### revokeAdmin
+Revokes the administrator rights from a user of a group. The target user should be specifyed using the `-u` or `--user` attribute followed by the telephone number starting with the countrycode. (example `revokeAdmin -u +491234567890`) 
+
+### changeGroupName
+changes the name of a group. (example `changeGroupName "<new grooup name>"`)
+
+### changeGroupDescription
+changes the descrition of a group. (example `changeGroupDescription "<new grooup description>"`)
+
 ### logNewMessages
 Logs the new messages from the last ~10 seconds to the selected signal chat.
 
