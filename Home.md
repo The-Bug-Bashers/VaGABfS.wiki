@@ -125,7 +125,7 @@ indicates that the user got prompted to verrify, that he realy wants to stop VaG
 - **5:** time of creation plus 2 minutes.
 
 ### timeout
-indecates, that one of the auto-reply funktions is on cooldown and the bot shoulden't reply to the accociated trigger message.
+Indicates, that one of the auto-reply funktions is on cooldown and the bot shoulden't reply to the accociated trigger message.
 
 - **1:** "timeout".
 - **2:** initiating message timestamp.
@@ -133,6 +133,17 @@ indecates, that one of the auto-reply funktions is on cooldown and the bot shoul
 - **4:** chat in wich the cooldown should apply.
 - **5:** time of creation plus the time the cooldown should last for. The time changes depending on the reply that is on cooldown.
 - **6:** name of the reply.
+
+### send
+sends a message.
+
+- **1:** "send".
+- **2:** "automation" information not required.
+- **3:** "automation" information not required.
+- **4:** chat to wich the message should get send.
+- **5:** time at wich the message should be send. If the providet time is in the oast, the message wil get send immediately.
+- **6:** message that should get send in signal-cli syntax. (exemple `-mthisIsAnExemple` will output: thisIsAnExemple). No spaces are allowed.
+- **7:** (optional) time interval in wich the message should be send again (endlesly) `-m1` for one minute, `-h1` for one hour,`-d1` for one day.
 
 
 # Auto-reply
@@ -172,4 +183,4 @@ trigger messages trigger a reply if there currently is no timeout for the reply 
 ## trigger times
 
 ### wednesday 00:00 AM
-- **reply:** "[it is wednesday my dudes](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fmittwoch-meine-freunde-v0-trc4iezxlkfb1.jpg%3Fauto%3Dwebp%26s%3Dec4fa02d32058bae9bae65c3d7c1835a16eac4db)"
+- **reply:** "[it is wednesday my dudes](https://d2j6dbq0eux0bg.cloudfront.net/images/77605319/3165655054.jpg)"
