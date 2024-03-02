@@ -9,6 +9,7 @@ To setup VaGABfS, follow the instructions below:
 
 Please note that VaGABfS.sh must always be running in order for VaGABfS to be active.
 
+
 # Command structure
 ## Executing a command
 To execute a command, you have to mention VaGABfS followed by the command you want to execute.
@@ -19,7 +20,9 @@ There are three levels of permissions: users, moderators and admins.
 * Moderators can execute most commands (including for example `voting`)
 * Admins can execute every command (including for example `stopBot`)
 
+
 # Manual
+
 ## User commands
 User commands are commands that everyone can execute.
 
@@ -86,6 +89,52 @@ Deletes one upcoming action. The command should be executed like this: `deleteUp
 ### addUpcomingAction
 Adds an upcoming action. The command should be executed like this: `addUpcomingAction "<argument 1> <argument 2> <argument 3> <argument 4> <argument 5> <argument 6> <argument 7> <argument 8>"`
 
+
+## More commands will be added soon.
+
+
+# Upcoming actions
+upcoming actions are 8 arrays in wich the bot stores actions it should perform in the future.
+
+## structure
+`upcomingActions1` storres the associated command.
+
+`upcomingActions2` storres the timestamp of the initiating message.
+
+`upcomingActions3` storres the Author of the initiating message.
+
+`upcomingActions4` storres the reply address for further actions. The reply adress is the telephonenumber of the initiating message author in a private chat or `-g` followed by the group code in a group.
+
+`upcomingActions5` storres the time then the action should be performed in UNIX in ms.
+
+`upcomingActions6` (optional) storres the first spetial parameter (if existing).
+
+`upcomingActions7` (optional) storres the seacond spetial parameter (if existing).
+
+`upcomingActions8` (optional) storres the third spetial parameter (if existing).
+
+## Associated commands
+
+### stopBot
+indicates that the user got prompted to verrify, that he realy wants to stop VaGABfS.
+
+- **1:** "stopBot".
+- **2:** initiating message timestamp.
+- **3:** initiating message author.
+- **4:** chat in wich the user got prompted to verrify, that he realy wants to stop VaGABfS.
+- **5:** time of creation plus 2 minutes.
+
+### timeout
+indecates, that one of the auto-reply funktions is on cooldown and the bot shoulden't reply to the accociated trigger message.
+
+- **1:** "timeout".
+- **2:** initiating message timestamp.
+- **3:** initiating message author.
+- **4:** chat in wich the cooldown should apply.
+- **5:** time of creation plus the time the cooldown should last for. The time changes depending on the reply that is on cooldown.
+- **6:** name of the reply.
+
+
 # Auto-reply
 Auto-reply is a funktion that lets VaGABfS automaticly reply to certain trigger-messages or times.
 
@@ -93,35 +142,34 @@ Auto-reply is a funktion that lets VaGABfS automaticly reply to certain trigger-
 trigger messages trigger a reply if there currently is no timeout for the reply in the chat the trigger message got send and if existing every condition is met.
 
 ### " nein ", " nö ", " ne "
-- timeout: 30 seconds
-- reply: "Doch‼"
-- contition: 1/5 chance
+- **timeout:** 30 seconds
+- **reply:** "Doch‼"
+- **contition:** 1/5 chance
 
 ### "guten morgen"
-- timeout: 30 minutes
-- reply: "Guten Morgen‼👋"
+- **timeout:** 30 minutes
+- **reply:** "Guten Morgen‼👋"
 
 ### "🦦"
-- timeout: 12 hours
-- reply: "Süßer Otter 🦦 😍"
+- **timeout:** 12 hours
+- **reply:** "Süßer Otter 🦦 😍"
 
 ### "allo"
-- timeout: 30 minutes
-- reply: "hallo"
+- **timeout:** 30 minutes
+- **reply:** "hallo"
 
 ### "gute nacht"
-- timeout: 15 minutes
-- reply: "Gute Nacht💤"
-- contition: not send by "+4915255665313"
+- **timeout:** 15 minutes
+- **reply:** "Gute Nacht💤"
+- **contition:** not send by "+4915255665313"
 
 ### "gute nacht"
-- timeout: 5 hours
-- reply: "Sleep well in your Bettgestell🛏️"
-- contition: send by "+4915255665313"
+- **timeout:** 5 hours
+- **reply:** "Sleep well in your Bettgestell🛏️"
+- **contition:** send by "+4915255665313"
+
 
 ## trigger times
 
-### wednesday 00:01 AM
-- reply: "[URL](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fmittwoch-meine-freunde-v0-trc4iezxlkfb1.jpg%3Fauto%3Dwebp%26s%3Dec4fa02d32058bae9bae65c3d7c1835a16eac4db)"
-
-## More commands will be added soon.
+### wednesday 00:00 AM
+- **reply:** "[it is wednesday my dudes](https://www.reddit.com/media?url=https%3A%2F%2Fpreview.redd.it%2Fmittwoch-meine-freunde-v0-trc4iezxlkfb1.jpg%3Fauto%3Dwebp%26s%3Dec4fa02d32058bae9bae65c3d7c1835a16eac4db)"
