@@ -3,7 +3,7 @@ Welcome to the VaGABfS wiki!
 # Setup-Guide
 To setup VaGABfS, follow the instructions below:
 1. Create a linux server. The code is adapted to Ubuntu 22.04 LTS. If you want to use a different OS, you need to pay attention to wich operating systhems are supportet by signal-cli (currently: Debian 11, Ubuntu 22.04 and Arch Linux). Our code should work for all of them.
-2. Run `curl https://github.com/The-Bug-Bashers/VaGABfS/blob/9321e44862063926bf8bd67dc342d1296af6c432/setup.sh | bash -` on the server. This starts installing and downloading things. To see which commands get executed during this process, go to [setup.sh](https://github.com/The-Bug-Bashers/VaGABfS/blob/9321e44862063926bf8bd67dc342d1296af6c432/setup.sh) on our repository.
+2. Run `curl https://github.com/The-Bug-Bashers/VaGABfS/blob/dev/setup.sh | bash -` on the server. This starts installing and downloading things. To see which commands get executed during this process, go to [setup.sh](https://github.com/The-Bug-Bashers/VaGABfS/blob/9321e44862063926bf8bd67dc342d1296af6c432/setup.sh) on our repository.
 3. Activate and configure signal-cli. To see how this works, go to the [Quickstart guide for signal-cli](https://github.com/AsamK/signal-cli/wiki/Quickstart).
 4. Execute `bash VaGABfS.sh` to start VaGABfS.
 
