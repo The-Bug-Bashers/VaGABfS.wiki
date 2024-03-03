@@ -100,6 +100,8 @@ Changes the role of an User.
 
 `--member`, `--moderator` or `--admin` are used to specify the role to wich the user should get set.
 
+### execute
+executes the command specifyed in the CLI of the server FaGABfS is running on. Exemple: `execute "whoami"`
 
 ## More commands will be added soon.
 
