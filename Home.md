@@ -89,6 +89,17 @@ Deletes one upcoming action. The command should be executed like this: `deleteUp
 ### addUpcomingAction
 Adds an upcoming action. The command should be executed like this: `addUpcomingAction "<argument 1> <argument 2> <argument 3> <argument 4> <argument 5> <argument 6> <argument 7> <argument 8>"`
 
+### changeRole
+Changes the role of an User.
+
+**-u / --user**
+
+`-u` or `--user` is used to specify the user.
+
+**--member / --moderator / --admin**
+
+`--member`, `--moderator` or `--admin` are used to specify the role to wich the user should get set.
+
 
 ## More commands will be added soon.
 
