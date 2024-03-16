@@ -47,12 +47,6 @@ Shows the role of the specified user
 ### help
 Displays a message to provide help with using VaGABfS.
 
-### vote
-Give your opinion to one of the currently running votings.
-
-### voteInfo
-Have a summary of all running votings and see the current state of the results.
-
 ## Moderator commands
 Moderator commands are commands that normal users can not execute beacause there is a potential for exploitation
 
@@ -60,7 +54,7 @@ Moderator commands are commands that normal users can not execute beacause there
 Removes all signal group admins exept the bot itself, sets the send messages permition to everyone, the change group details permition to ownly admins, the add members permition to ownly admins, disables the join link and disables dissapearing messages.
 
 ## admin commands
-Admin commands are commands that only admins can execute. admins fahe full control over the group.
+Admin commands are commands that only admins can execute. admins have full control over the group and bot behavior.
 
 ### addMember
 Adds a user to a group. The target user should be specified using the `-u` or `--user` attribute followed by the telephone number starting with the country-code. (example: `addMember -u +491234567890`)
