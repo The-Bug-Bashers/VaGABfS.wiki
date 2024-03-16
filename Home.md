@@ -24,7 +24,7 @@ There are three levels of permissions: users, moderators and admins.
 # Manual
 
 ## User commands
-User commands are commands that everyone can execute.
+User commands are commands that everyone can execute beacause it is not possible to cause demmeage with them.
 
 ### whoAreYou
 Sends this message: https://github.com/The-Bug-Bashers/VaGABfS/issues/2#issuecomment-1944608547
@@ -53,8 +53,14 @@ Give your opinion to one of the currently running votings.
 ### voteInfo
 Have a summary of all running votings and see the current state of the results.
 
+## Moderator commands
+Moderator commands are commands that normal users can not execute beacause there is a potential for exploitation
+
+### takeControl
+Removes all signal group admins exept the bot itself, sets the send messages permition to everyone, the change group details permition to ownly admins, the add members permition to ownly admins, disables the join link and disables dissapearing messages.
+
 ## admin commands
-Admin commands are commands that only admins can execute.
+Admin commands are commands that only admins can execute. admins fahe full control over the group.
 
 ### addMember
 Adds a user to a group. The target user should be specified using the `-u` or `--user` attribute followed by the telephone number starting with the country-code. (example: `addMember -u +491234567890`)
